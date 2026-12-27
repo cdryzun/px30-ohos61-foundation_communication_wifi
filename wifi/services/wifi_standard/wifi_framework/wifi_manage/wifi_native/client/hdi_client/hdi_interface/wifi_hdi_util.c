@@ -1085,8 +1085,8 @@ int GetScanResultText(const struct WifiScanResultExt *scanResult,
 
     mesh = HdiBssGetIe(scanResult->ie, scanResult->ieLen, HDI_EID_MESH_ID);
     p2p = HdiBssGetVendorIe(scanResult->ie, scanResult->ieLen, HDI_P2P_IE_VENDOR_TYPE);
-    if (!p2p)
-        p2p = HdiBssGetVendorBeacon(scanResult->ie, scanResult->ieLen,
+    if (!p2p && scanResult->beaconIe != NULL && scanResult->beaconIeLen > 0)
+        p2p = HdiBssGetVendorIe(scanResult->beaconIe,
             scanResult->beaconIeLen, HDI_P2P_IE_VENDOR_TYPE);
     if (p2p && elems->ssidLen == HDI_P2P_CARD_SSID_LEN && 
         memcmp(elems->ssid, HDI_P2P_CARD_SSID, HDI_P2P_CARD_SSID_LEN) == 0) {
