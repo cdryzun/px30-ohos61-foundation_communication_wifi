@@ -1,0 +1,56 @@
+{
+    "string":[
+        {
+            "name":"actions_menu_user_agent",
+            "value":"[TS_1079368]_Browser UA"
+        },
+        {
+            "name":"contextmenu_open_in_browser",
+            "value":"[TS_1079373]_Open in Browser"
+        },
+        {
+            "name":"site_setting_single_website_title",
+            "value":"[TS_1079367]_%s settings"
+        },
+        {
+            "name":"user_agent_harmony",
+            "value":"[TS_1079375]_HarmonyOS"
+        },
+        {
+            "name":"compatibility_mode_of_the_mobile_version",
+            "value":"[TS_1079374]_Mobile site"
+        },
+        {
+            "name":"compatibility_mode_of_the_PC_version",
+            "value":"[TS_1079369]_Desktop site"
+        },
+        {
+            "name":"continue_visit",
+            "value":"[TS_1080169]_Continue to this site?"
+        },
+        {
+            "name":"ssl_normal_error_msg",
+            "value":"[TS_1080171]_This site's SSL certificate has expired or is untrusted. There may be a security risk if you continue."
+        },
+        {
+            "name":"ssl_error_dialog_continue_btn",
+            "value":"[TS_1080170]_Continue"
+        },
+        {
+            "name":"confirm_dialog_cancel",
+            "value":"[TS_1080168]_Cancel"
+        },
+        {
+            "name":"EntryAbility_label",
+            "value":"[TS_1079372]_portal login"
+        },
+        {
+            "name":"EntryAbility_desc",
+            "value":"[TS_1079371]_description"
+        },
+        {
+            "name":"module_desc",
+            "value":"[TS_1079370]_module description"
+        }
+    ]
+}
